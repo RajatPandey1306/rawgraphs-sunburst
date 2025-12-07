@@ -1,0 +1,21 @@
+department,expense,amount
+Sales,Tools,50954
+Sales,Travel,28440
+Sales,Training,15200
+Sales,Equipment,32100
+Operations,Facilities,40882
+Operations,Supplies,15597
+Operations,Maintenance,22350
+Operations,Utilities,18900
+Marketing,Advertising,65500
+Marketing,Events,45200
+Marketing,Software,28900
+Marketing,Content,19800
+IT,Hardware,58900
+IT,Software Licenses,35600
+IT,Infrastructure,41200
+IT,Security,27800
+HR,Training,22400
+HR,Recruitment,18900
+HR,Payroll Systems,14600
+Finance,Audit,16500
